@@ -1,8 +1,8 @@
 cask "aws-vpn-menubar" do
-  version "0.2.0"
-  sha256 "963daa190bf9eaa2c0af3c4d055bc2fceb1e67c72084effa6e056905d5d99c1c"
+  version "0.2.1"
+  sha256 "339724ede654235954a7361bba773eca379f990c845a6eaff0a117b537a66622"
 
-  url "https://github.com/camescasse/aws-vpn-cli/releases/download/v0.2.0/AWSVPNMenuBar_0.2.0_macos.zip"
+  url "https://github.com/camescasse/aws-vpn-cli/releases/download/v0.2.1/AWSVPNMenuBar_0.2.1_macos.zip"
   name "AWS VPN Menu Bar"
   desc "Native macOS menu bar utility for aws-vpn-cli"
   homepage "https://github.com/camescasse/aws-vpn-cli"

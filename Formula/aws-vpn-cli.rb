@@ -1,26 +1,26 @@
 class AwsVpnCli < Formula
   desc "Standalone, zero-dependency AWS Client VPN CLI and daemon"
   homepage "https://github.com/camescasse/aws-vpn-cli"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/camescasse/aws-vpn-cli/releases/download/v0.2.0/aws-vpn-cli_0.2.0_darwin_arm64.tar.gz"
-      sha256 "36d372c695ccb0036272bb91831f30521ecb0561d33bf97ecdd3c1d7d4147f77"
+      url "https://github.com/camescasse/aws-vpn-cli/releases/download/v0.2.1/aws-vpn-cli_0.2.1_darwin_arm64.tar.gz"
+      sha256 "0232d4ff849f7517d7792b7c830f8863a43ad1b372e81d8988d23170a887e818"
     else
-      url "https://github.com/camescasse/aws-vpn-cli/releases/download/v0.2.0/aws-vpn-cli_0.2.0_darwin_amd64.tar.gz"
-      sha256 "376733de96c5417786365590c43ae4102e54dd9291fb4a65eaf205e1d74a3bac"
+      url "https://github.com/camescasse/aws-vpn-cli/releases/download/v0.2.1/aws-vpn-cli_0.2.1_darwin_amd64.tar.gz"
+      sha256 "3e9fdd5f2c7d3e23e545ecef1ac87fb31b74ee3f97fb486264ec6deafdaaeccf"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/camescasse/aws-vpn-cli/releases/download/v0.2.0/aws-vpn-cli_0.2.0_linux_arm64.tar.gz"
-      sha256 "cf2f684d6c35c602bb32ff10bcc22427aa68ba0a54c86cc5a2334d587aa7ccc3"
+      url "https://github.com/camescasse/aws-vpn-cli/releases/download/v0.2.1/aws-vpn-cli_0.2.1_linux_arm64.tar.gz"
+      sha256 "b24695c0f05605390bd04991f437a8337191f4f18fed20d57f38457bccfef50a"
     else
-      url "https://github.com/camescasse/aws-vpn-cli/releases/download/v0.2.0/aws-vpn-cli_0.2.0_linux_amd64.tar.gz"
-      sha256 "36956a9d01bae4f6a4ba79ebfa80cb463fb00931bcf2a498df286b987825ad5b"
+      url "https://github.com/camescasse/aws-vpn-cli/releases/download/v0.2.1/aws-vpn-cli_0.2.1_linux_amd64.tar.gz"
+      sha256 "11c7c7adc7b404d03ede1c2291e74cd945048e1809d15f471b9be71fee387a92"
     end
   end
 
